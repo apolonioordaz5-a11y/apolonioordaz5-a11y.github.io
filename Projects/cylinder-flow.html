@@ -5,11 +5,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Wind-tunnel study of pressure distribution, wake velocity, and drag for flow over a circular cylinder.">
   <title>Cylinder in Uniform Flow - Apolonio Ordaz</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap">
-  <link rel="stylesheet" href="../style.css?v=9">
-  <link rel="stylesheet" href="../case-study.css?v=4">
+  <link rel="stylesheet" href="../style.css?v=10">
+  <link rel="stylesheet" href="../case-study.css?v=5">
+  <link rel="stylesheet" href="../paper.css?v=1">
 </head>
 <body id="top" class="project-detail">
   <a class="skip-link" href="#main-content">Skip to content</a>
@@ -139,15 +137,10 @@
       <h1>Measured the drag on a cylinder two different ways.</h1>
       <p class="cs-lead">In Cal Poly&rsquo;s wind tunnel, my team of four measured air pressure around a cylinder and the wake behind it. One method matched published data and the other didn&rsquo;t. Figuring out why was the real lesson.</p>
 
-      <dl class="cs-facts">
-        <div><dt>Role</dt><dd>Testing &amp; analysis</dd></div>
-        <div><dt>Team</dt><dd>4 students</dd></div>
-        <div><dt>Equipment</dt><dd>Wind tunnel, Pitot-static probe</dd></div>
-        <div><dt>Course</dt><dd>ME 347, Cal Poly</dd></div>
-      </dl>
     </header>
 
-    <figure class="cs-hero cs-hero--legacy">
+    <section class="cs-sheet" aria-label="Project summary">
+      <figure class="cs-hero cs-hero--legacy">
       <figure class="flow-hero" aria-labelledby="flow-hero-caption">
       <svg viewBox="0 0 1000 520" role="img" aria-labelledby="flow-title flow-desc">
         <title id="flow-title">Flow over a pressure-tapped circular cylinder</title>
@@ -173,17 +166,29 @@
     </figure>
     </figure>
 
-    <section class="cs-story" aria-label="Project summary">
-      <article>
-        <p class="cs-label">The problem</p>
-        <p>Drag is hard to measure directly, so engineers infer it from pressure. But which measurement can you trust?</p>
-      </article>
-      <article>
-        <p class="cs-label">What I did</p>
+      <div class="cs-sheet__side">
+        <article>
+          <p class="cs-label">Problem statement:</p>
+          <p>Drag is hard to measure directly, so engineers infer it from pressure. But which measurement can you trust?</p>
+        </article>
+        <div>
+          <p class="cs-sheet__label">Knowns:</p>
+          <dl class="cs-facts">
+        <div><dt>Role</dt><dd>Testing &amp; analysis</dd></div>
+        <div><dt>Team</dt><dd>4 students</dd></div>
+        <div><dt>Equipment</dt><dd>Wind tunnel, Pitot-static probe</dd></div>
+        <div><dt>Course</dt><dd>ME 347, Cal Poly</dd></div>
+      </dl>
+        </div>
+      </div>
+
+      <article class="cs-sheet__solution">
+        <p class="cs-label">Solution (what I did):</p>
         <p>Recorded surface pressure every 10&deg; around the cylinder and surveyed the wake at two distances behind it.</p>
       </article>
-      <article>
-        <p class="cs-label">The result</p>
+
+      <article class="cs-answer">
+        <p class="cs-label">Answer:</p>
         <p>The pressure data matched known behavior. I traced the wake mismatch to specific measurement error sources.</p>
       </article>
     </section>
@@ -238,7 +243,7 @@
       <div class="fea-copy">
         <p>The stagnation point produced the largest pressure coefficient, C<sub>p</sub> = 1.03. Pressure fell as the flow accelerated around the cylinder, reached C<sub>p</sub> = -1.54 near 70 degrees, and remained negative across the rear surface—a broad low-pressure region consistent with separated flow.</p>
       </div>
-      <figure class="flow-chart"><img class="no-lightbox" src="../images/Fluid Mechanics/pressure-coefficient.svg" alt="Line chart of pressure coefficient versus cylinder angle, falling from 1.03 at zero degrees to a minimum of negative 1.54 near seventy degrees"><figcaption>Nineteen surface measurements captured the high-pressure stagnation point, acceleration around the side, and separated rear region.</figcaption></figure>
+      <figure class="flow-chart"><img class="no-lightbox" src="../images/Fluid Mechanics/pressure-coefficient.svg?v=2" alt="Line chart of pressure coefficient versus cylinder angle, falling from 1.03 at zero degrees to a minimum of negative 1.54 near seventy degrees"><figcaption>Nineteen surface measurements captured the high-pressure stagnation point, acceleration around the side, and separated rear region.</figcaption></figure>
       <div class="fea-callout"><strong>Interpretation:</strong> the nearly flat, negative pressure on the back side indicates that the boundary layer separated and left a wide turbulent wake rather than recovering to the ideal-flow pressure distribution.</div>
     </section>
 
@@ -247,7 +252,7 @@
       <div class="fea-copy">
         <p>Both wake surveys showed their lowest normalized velocity near the cylinder centerline and recovery toward free-stream velocity away from the wake. The profile farther downstream appeared broader and smoother, which is consistent with turbulent mixing.</p>
       </div>
-      <figure class="flow-chart"><img class="no-lightbox" src="../images/Fluid Mechanics/wake-profile.svg" alt="Two normalized velocity profiles showing a central wake deficit at seventeen and a half and twenty-five inches downstream"><figcaption>Normalized velocity u/U plotted against normalized vertical position y/D for both traverse locations.</figcaption></figure>
+      <figure class="flow-chart"><img class="no-lightbox" src="../images/Fluid Mechanics/wake-profile.svg?v=2" alt="Two normalized velocity profiles showing a central wake deficit at seventeen and a half and twenty-five inches downstream"><figcaption>Normalized velocity u/U plotted against normalized vertical position y/D for both traverse locations.</figcaption></figure>
     </section>
 
     <section class="fea-section">
@@ -343,6 +348,6 @@
     </div>
   </footer>
 
-  <script src="../script.js?v=5"></script>
+  <script src="../script.js?v=6"></script>
 </body>
 </html>

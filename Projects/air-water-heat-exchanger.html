@@ -5,11 +5,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Measured heat transfer and pressure drop in an air-water parallel-flow heat exchanger and compared both with standard correlations.">
   <title>Air-Water Heat Exchanger Test | Apolonio Ordaz</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap">
-  <link rel="stylesheet" href="../style.css?v=9">
-  <link rel="stylesheet" href="../case-study.css?v=4">
+  <link rel="stylesheet" href="../style.css?v=10">
+  <link rel="stylesheet" href="../case-study.css?v=5">
+  <link rel="stylesheet" href="../paper.css?v=1">
 </head>
 <body id="top" class="project-detail">
   <a class="skip-link" href="#main-content">Skip to content</a>
@@ -139,29 +137,36 @@
       <h1>Tested how well textbook equations predict a real heat exchanger.</h1>
       <p class="cs-lead">Hot air ran through a tube cooled by water flowing the same direction. In a team of 3, I took measurements and built the Excel formulas that turned them into results we could compare with standard correlations.</p>
 
-      <dl class="cs-facts">
+    </header>
+
+    <section class="cs-sheet" aria-label="Project summary">
+      <figure class="cs-hero">
+      <img src="../images/Heat Transfer/nusselt-vs-reynolds.svg?v=2" alt="Chart of Nusselt number versus Reynolds number. Five measured points rise from 42.1 to 130.3, above the Dittus-Boelter line.">
+    </figure>
+
+      <div class="cs-sheet__side">
+        <article>
+          <p class="cs-label">Problem statement:</p>
+          <p>Heat transfer and pressure drop at five airflow rates in a parallel-flow exchanger.</p>
+        </article>
+        <div>
+          <p class="cs-sheet__label">Knowns:</p>
+          <dl class="cs-facts">
         <div><dt>Role</dt><dd>Excel calculations &amp; measurements</dd></div>
         <div><dt>Team</dt><dd>Team of 3</dd></div>
         <div><dt>Equipment</dt><dd>Type-K thermocouples, manometers, rotameter</dd></div>
         <div><dt>Course</dt><dd>Heat Transfer Lab, Cal Poly</dd></div>
       </dl>
-    </header>
+        </div>
+      </div>
 
-    <figure class="cs-hero">
-      <img src="../images/Heat Transfer/nusselt-vs-reynolds.svg" alt="Chart of Nusselt number versus Reynolds number. Five measured points rise from 42.1 to 130.3, above the Dittus-Boelter line.">
-    </figure>
-
-    <section class="cs-story" aria-label="Project summary">
-      <article>
-        <p class="cs-label">What we tested</p>
-        <p>Heat transfer and pressure drop at five airflow rates in a parallel-flow exchanger.</p>
-      </article>
-      <article>
-        <p class="cs-label">What I did</p>
+      <article class="cs-sheet__solution">
+        <p class="cs-label">Solution (what I did):</p>
         <p>Built the formulas in a linked Excel workbook that turned raw readings into the report&rsquo;s results using empirical fluid property data. Also took measurements by hand with the team.</p>
       </article>
-      <article>
-        <p class="cs-label">The result</p>
+
+      <article class="cs-answer">
+        <p class="cs-label">Answer:</p>
         <p>Friction stayed within 2.1% of Blasius. Nusselt number ran about 11 to 18% above Dittus-Boelter.</p>
       </article>
     </section>
@@ -179,7 +184,7 @@
         <p>Every run was turbulent, with Reynolds numbers from about 11,100 to 49,200. Across that range the convection coefficient rose from 41.4 to 128.8 W/m&sup2;&middot;K, while the friction factor fell from 0.031 to about 0.022.</p>
         <p>The pressure drop matched its correlation closely. Heat transfer followed the expected trend but measured higher at every airflow, with the widest gap at the lowest one.</p>
       </div>
-      <figure class="flow-chart"><img src="../images/Heat Transfer/friction-vs-reynolds.svg" alt="Chart of Darcy friction factor versus Reynolds number. Five measured points fall from 0.0305 to 0.0215 along the Blasius line." width="1280" height="720" loading="lazy"><figcaption>Measured friction factor against the Blasius correlation at all five airflow rates.</figcaption></figure>
+      <figure class="flow-chart"><img src="../images/Heat Transfer/friction-vs-reynolds.svg?v=2" alt="Chart of Darcy friction factor versus Reynolds number. Five measured points fall from 0.0305 to 0.0215 along the Blasius line." width="1280" height="720" loading="lazy"><figcaption>Measured friction factor against the Blasius correlation at all five airflow rates.</figcaption></figure>
     </section>
 
     <section class="cs-section">
@@ -264,6 +269,6 @@
     </div>
   </footer>
 
-  <script src="../script.js?v=5"></script>
+  <script src="../script.js?v=6"></script>
 </body>
 </html>

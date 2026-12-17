@@ -464,3 +464,23 @@ if (careerTimeline) {
   window.addEventListener('resize', requestTimelineUpdate);
   requestTimelineUpdate();
 }
+
+// Homepage project board: filter by category.
+var projectBoard = document.querySelector('.selected-work .feature-list, #projects .feature-list');
+var projectFilters = Array.from(document.querySelectorAll('.filters button'));
+if (projectBoard) {
+  projectFilters.forEach(function (button) {
+    button.addEventListener('click', function () {
+      var category = button.getAttribute('data-filter');
+      projectFilters.forEach(function (other) {
+        other.setAttribute('aria-pressed', String(other === button));
+      });
+      projectBoard.querySelectorAll('.feature').forEach(function (card) {
+        card.hidden = Boolean(category) && card.getAttribute('data-category') !== category;
+        card.classList.add('is-visible');
+      });
+      if (category) projectBoard.setAttribute('data-filter', category);
+      else projectBoard.removeAttribute('data-filter');
+    });
+  });
+}

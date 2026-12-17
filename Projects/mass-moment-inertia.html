@@ -5,11 +5,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Experimental measurement of mass moment of inertia for a wood board and B-2 Spirit model using torsional vibration and pendulum methods.">
   <title>B-2 Mass Moment of Inertia - Apolonio Ordaz</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap">
-  <link rel="stylesheet" href="../style.css?v=9">
-  <link rel="stylesheet" href="../case-study.css?v=4">
+  <link rel="stylesheet" href="../style.css?v=10">
+  <link rel="stylesheet" href="../case-study.css?v=5">
+  <link rel="stylesheet" href="../paper.css?v=1">
 </head>
 <body id="top" class="project-detail">
   <a class="skip-link" href="#main-content">Skip to content</a>
@@ -139,29 +137,36 @@
       <h1>Measured how a B-2 bomber model resists rotation.</h1>
       <p class="cs-lead">Engineers need to know how an aircraft&rsquo;s mass is spread out to predict how it handles. With a teammate, I measured a B-2 Spirit model&rsquo;s roll and yaw inertia, after first proving our test methods on a board we could check by hand.</p>
 
-      <dl class="cs-facts">
-        <div><dt>Role</dt><dd>Testing &amp; data analysis</dd></div>
-        <div><dt>Team</dt><dd>With Bryan Figueroa</dd></div>
-        <div><dt>Methods</dt><dd>Torsion &amp; pendulum tests</dd></div>
-        <div><dt>School</dt><dd>Cal Poly SLO</dd></div>
-      </dl>
     </header>
 
-    <figure class="cs-hero">
+    <section class="cs-sheet" aria-label="Project summary">
+      <figure class="cs-hero">
       <img src="../images/Mass Moment Inertia/b2-torsion-hero.png" alt="B-2 Spirit model suspended in the torsional vibration test fixture">
     </figure>
 
-    <section class="cs-story" aria-label="Project summary">
-      <article>
-        <p class="cs-label">The problem</p>
-        <p>A B-2&rsquo;s complex shape has no simple formula for its inertia. The only way to know it is to measure it, and to trust the measurement.</p>
-      </article>
-      <article>
-        <p class="cs-label">What I did</p>
+      <div class="cs-sheet__side">
+        <article>
+          <p class="cs-label">Problem statement:</p>
+          <p>A B-2&rsquo;s complex shape has no simple formula for its inertia. The only way to know it is to measure it, and to trust the measurement.</p>
+        </article>
+        <div>
+          <p class="cs-sheet__label">Knowns:</p>
+          <dl class="cs-facts">
+        <div><dt>Role</dt><dd>Testing &amp; data analysis</dd></div>
+        <div><dt>Team</dt><dd>Team of 2</dd></div>
+        <div><dt>Methods</dt><dd>Torsion &amp; pendulum tests</dd></div>
+        <div><dt>School</dt><dd>Cal Poly SLO</dd></div>
+      </dl>
+        </div>
+      </div>
+
+      <article class="cs-sheet__solution">
+        <p class="cs-label">Solution (what I did):</p>
         <p>Proved two test methods on a wood board with a known answer, then used the more reliable method on the B-2 model.</p>
       </article>
-      <article>
-        <p class="cs-label">The result</p>
+
+      <article class="cs-answer">
+        <p class="cs-label">Answer:</p>
         <p>Board results landed as close as 3.56% to theory. I delivered roll and yaw values for the B-2 and pinpointed how to shrink the biggest source of error.</p>
       </article>
     </section>
@@ -209,7 +214,7 @@
     <details class="cs-details">
       <summary>Full engineering write-up</summary>
       <div class="cs-details__body">
-        <p class="fea-intro">Working with Bryan Figueroa, I measured the mass moment of inertia of a B-2 Spirit model about its roll and yaw axes. We first tested both methods on a rectangular wood board with known theoretical inertia, then used the better validated method for the aircraft model.</p>
+        <p class="fea-intro">Working in a team of 2, I measured the mass moment of inertia of a B-2 Spirit model about its roll and yaw axes. We first tested both methods on a rectangular wood board with known theoretical inertia, then used the better validated method for the aircraft model.</p>
     <section class="fea-section">
       <div class="fea-section-heading"><span class="fea-section-number">01</span><div><h2>Validate the measurement</h2><p class="fea-section-kicker">Known geometry before complex geometry</p></div></div>
       <div class="fea-copy">
@@ -356,6 +361,6 @@
     </div>
   </footer>
 
-  <script src="../script.js?v=5"></script>
+  <script src="../script.js?v=6"></script>
 </body>
 </html>

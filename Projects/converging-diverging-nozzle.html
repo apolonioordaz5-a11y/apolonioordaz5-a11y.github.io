@@ -4,11 +4,9 @@
   <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Experimental study of choking, pressure ratio, and Mach number through a converging-diverging nozzle.">
   <title>Choked Flow Through a Converging-Diverging Nozzle - Apolonio Ordaz</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap">
-  <link rel="stylesheet" href="../style.css?v=9">
-  <link rel="stylesheet" href="../case-study.css?v=4">
+  <link rel="stylesheet" href="../style.css?v=10">
+  <link rel="stylesheet" href="../case-study.css?v=5">
+  <link rel="stylesheet" href="../paper.css?v=1">
 </head>
 <body id="top" class="project-detail">
   <a class="skip-link" href="#main-content">Skip to content</a>
@@ -137,29 +135,36 @@
       <h1>Pushed airflow to the speed of sound in a nozzle.</h1>
       <p class="cs-lead">With a team of four, I ramped up a compressor until the flow through a nozzle&rsquo;s throat choked at Mach 1, then solved a data anomaly that seemed to say the flow had gone supersonic.</p>
 
-      <dl class="cs-facts">
+    </header>
+
+    <section class="cs-sheet" aria-label="Project summary">
+      <figure class="cs-hero cs-hero--contain">
+      <img src="../images/Compressible Nozzle/compressible-flow-apparatus.png" alt="Centrifugal compressor connected to the transparent converging-diverging nozzle and pressure instrumentation">
+    </figure>
+
+      <div class="cs-sheet__side">
+        <article>
+          <p class="cs-label">Problem statement:</p>
+          <p>Rocket and jet nozzles depend on choked flow, where the throat hits the speed of sound and the flow can&rsquo;t increase any further.</p>
+        </article>
+        <div>
+          <p class="cs-sheet__label">Knowns:</p>
+          <dl class="cs-facts">
         <div><dt>Role</dt><dd>Testing &amp; analysis</dd></div>
         <div><dt>Team</dt><dd>4 students</dd></div>
         <div><dt>Equipment</dt><dd>Compressor, pressure transducers</dd></div>
         <div><dt>Course</dt><dd>ME 347, Cal Poly</dd></div>
       </dl>
-    </header>
+        </div>
+      </div>
 
-    <figure class="cs-hero cs-hero--contain">
-      <img src="../images/Compressible Nozzle/compressible-flow-apparatus.png" alt="Centrifugal compressor connected to the transparent converging-diverging nozzle and pressure instrumentation">
-    </figure>
-
-    <section class="cs-story" aria-label="Project summary">
-      <article>
-        <p class="cs-label">The problem</p>
-        <p>Rocket and jet nozzles depend on choked flow, where the throat hits the speed of sound and the flow can&rsquo;t increase any further.</p>
-      </article>
-      <article>
-        <p class="cs-label">What I did</p>
+      <article class="cs-sheet__solution">
+        <p class="cs-label">Solution (what I did):</p>
         <p>Measured pressure at three points across compressor settings and compared two flow models.</p>
       </article>
-      <article>
-        <p class="cs-label">The result</p>
+
+      <article class="cs-answer">
+        <p class="cs-label">Answer:</p>
         <p>Pinpointed choking with a measured pressure ratio of 0.537 vs. 0.528 in theory, and traced the &ldquo;supersonic&rdquo; reading to the sensor&rsquo;s true location.</p>
       </article>
     </section>
@@ -297,5 +302,5 @@
     </div>
   </footer>
 
-  <script src="../script.js?v=5"></script>
+  <script src="../script.js?v=6"></script>
 </body></html>

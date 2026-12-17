@@ -5,11 +5,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Design, analysis, fabrication, and physical validation of a low-cost PVC knee scooter.">
   <title>PVC Knee Scooter - Apolonio Ordaz</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap">
-  <link rel="stylesheet" href="../style.css?v=9">
-  <link rel="stylesheet" href="../case-study.css?v=4">
+  <link rel="stylesheet" href="../style.css?v=10">
+  <link rel="stylesheet" href="../case-study.css?v=5">
+  <link rel="stylesheet" href="../paper.css?v=1">
 </head>
 <body id="top" class="project-detail">
   <a class="skip-link" href="#main-content">Skip to content</a>
@@ -139,29 +137,36 @@
       <h1>Designed, built, and tested a knee scooter for $174.</h1>
       <p class="cs-lead">A stable, low-cost alternative to crutches. With three teammates, I took it from body measurements and hand calculations through two rounds of simulation to a PVC prototype that held about twice its intended load.</p>
 
-      <dl class="cs-facts">
+    </header>
+
+    <section class="cs-sheet" aria-label="Project summary">
+      <figure class="cs-hero">
+      <img src="../images/Scooter Project/knee-scooter-outdoor-hero.jpg" alt="Completed white PVC knee scooter outdoors, showing the padded knee platform, steering column, and wheel layout">
+    </figure>
+
+      <div class="cs-sheet__side">
+        <article>
+          <p class="cs-label">Problem statement:</p>
+          <p>Someone with a leg injury needs a stable, affordable way to get around without crutches.</p>
+        </article>
+        <div>
+          <p class="cs-sheet__label">Knowns:</p>
+          <dl class="cs-facts">
         <div><dt>Role</dt><dd>Design, analysis &amp; build</dd></div>
         <div><dt>Team</dt><dd>Team of 4</dd></div>
         <div><dt>Material</dt><dd>Schedule 40 PVC</dd></div>
         <div><dt>Cost</dt><dd>$173.73</dd></div>
       </dl>
-    </header>
+        </div>
+      </div>
 
-    <figure class="cs-hero">
-      <img src="../images/Scooter Project/knee-scooter-outdoor-hero.jpg" alt="Completed white PVC knee scooter outdoors, showing the padded knee platform, steering column, and wheel layout">
-    </figure>
-
-    <section class="cs-story" aria-label="Project summary">
-      <article>
-        <p class="cs-label">The problem</p>
-        <p>Someone with a leg injury needs a stable, affordable way to get around without crutches.</p>
-      </article>
-      <article>
-        <p class="cs-label">What I did</p>
+      <article class="cs-sheet__solution">
+        <p class="cs-label">Solution (what I did):</p>
         <p>Sized the frame from body measurements, checked it with hand calculations, and used two rounds of FEA to remove extra material before building it.</p>
       </article>
-      <article>
-        <p class="cs-label">The result</p>
+
+      <article class="cs-answer">
+        <p class="cs-label">Answer:</p>
         <p>The prototype held about 2&times; its design load, and its measured deflection was under half of what the simulation predicted.</p>
       </article>
     </section>
@@ -536,6 +541,6 @@
     </div>
   </footer>
 
-  <script src="../script.js?v=5"></script>
+  <script src="../script.js?v=6"></script>
 </body>
 </html>

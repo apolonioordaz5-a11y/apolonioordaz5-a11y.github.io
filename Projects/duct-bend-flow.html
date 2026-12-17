@@ -5,11 +5,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Experimental study of pressure distribution and energy loss through a rectangular duct with a 90-degree bend.">
   <title>Flow Through a 90-Degree Duct Bend - Apolonio Ordaz</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap">
-  <link rel="stylesheet" href="../style.css?v=9">
-  <link rel="stylesheet" href="../case-study.css?v=4">
+  <link rel="stylesheet" href="../style.css?v=10">
+  <link rel="stylesheet" href="../case-study.css?v=5">
+  <link rel="stylesheet" href="../paper.css?v=1">
 </head>
 <body id="top" class="project-detail">
   <a class="skip-link" href="#main-content">Skip to content</a>
@@ -139,29 +137,36 @@
       <h1>Mapped how airflow pressure shifts through a 90&deg; turn.</h1>
       <p class="cs-lead">Every bend in a duct costs energy. With a team of four, I measured pressure at 30 points around a bend, compared it with two textbook models, and quantified exactly how much the turn costs.</p>
 
-      <dl class="cs-facts">
+    </header>
+
+    <section class="cs-sheet" aria-label="Project summary">
+      <figure class="cs-hero cs-hero--contain">
+      <img src="../images/Duct Flow/duct-apparatus.png" alt="Airflow box feeding a rectangular duct with pressure taps around a 90-degree bend">
+    </figure>
+
+      <div class="cs-sheet__side">
+        <article>
+          <p class="cs-label">Problem statement:</p>
+          <p>Bends in ductwork waste energy, but how much, and why?</p>
+        </article>
+        <div>
+          <p class="cs-sheet__label">Knowns:</p>
+          <dl class="cs-facts">
         <div><dt>Role</dt><dd>Testing &amp; analysis</dd></div>
         <div><dt>Team</dt><dd>4 students</dd></div>
         <div><dt>Equipment</dt><dd>Airflow bench, manometer</dd></div>
         <div><dt>Course</dt><dd>ME 347, Cal Poly</dd></div>
       </dl>
-    </header>
+        </div>
+      </div>
 
-    <figure class="cs-hero cs-hero--contain">
-      <img src="../images/Duct Flow/duct-apparatus.png" alt="Airflow box feeding a rectangular duct with pressure taps around a 90-degree bend">
-    </figure>
-
-    <section class="cs-story" aria-label="Project summary">
-      <article>
-        <p class="cs-label">The problem</p>
-        <p>Bends in ductwork waste energy, but how much, and why?</p>
-      </article>
-      <article>
-        <p class="cs-label">What I did</p>
+      <article class="cs-sheet__solution">
+        <p class="cs-label">Solution (what I did):</p>
         <p>Read 30 pressure taps with a manometer and compared the results to one- and two-dimensional flow models.</p>
       </article>
-      <article>
-        <p class="cs-label">The result</p>
+
+      <article class="cs-answer">
+        <p class="cs-label">Answer:</p>
         <p>The bend lost about 3&times; the pressure of an equivalent straight duct (78.33 vs. 25.75 Pa), a loss coefficient of K = 0.112.</p>
       </article>
     </section>
@@ -342,6 +347,6 @@
     </div>
   </footer>
 
-  <script src="../script.js?v=5"></script>
+  <script src="../script.js?v=6"></script>
 </body>
 </html>

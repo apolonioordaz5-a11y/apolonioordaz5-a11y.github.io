@@ -5,11 +5,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Apolonio Ordaz's finite element analysis studies in model validation, structural optimization, stress concentrations, and buckling.">
   <title>Finite Element Analysis Studies - Apolonio Ordaz</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap">
-  <link rel="stylesheet" href="../style.css?v=9">
-  <link rel="stylesheet" href="../case-study.css?v=4">
+  <link rel="stylesheet" href="../style.css?v=10">
+  <link rel="stylesheet" href="../case-study.css?v=5">
+  <link rel="stylesheet" href="../paper.css?v=1">
 </head>
 <body id="top" class="project-detail">
   <a class="skip-link" href="#main-content">Skip to content</a>
@@ -139,29 +137,36 @@
       <h1>Proved simulations could be trusted, then used them to design.</h1>
       <p class="cs-lead">Simulation software always produces a colorful answer, but not always a correct one. Across four studies, I checked SolidWorks models against hand calculations, fixed what was wrong, and used the verified models to choose lighter, stronger designs.</p>
 
-      <dl class="cs-facts">
+    </header>
+
+    <section class="cs-sheet" aria-label="Project summary">
+      <figure class="cs-hero cs-hero--contain">
+      <img src="../images/FEA/stress-concentration-hero.png" alt="SolidWorks von Mises stress contour showing a stress concentration at a fillet">
+    </figure>
+
+      <div class="cs-sheet__side">
+        <article>
+          <p class="cs-label">Problem statement:</p>
+          <p>A simulation can look convincing and still be wrong. The wrong supports or a coarse mesh quietly skew every result.</p>
+        </article>
+        <div>
+          <p class="cs-sheet__label">Knowns:</p>
+          <dl class="cs-facts">
         <div><dt>Role</dt><dd>Modeling &amp; analysis</dd></div>
         <div><dt>Tool</dt><dd>SolidWorks Simulation</dd></div>
         <div><dt>Scope</dt><dd>4 studies</dd></div>
         <div><dt>Course</dt><dd>ME 328, Cal Poly</dd></div>
       </dl>
-    </header>
+        </div>
+      </div>
 
-    <figure class="cs-hero cs-hero--contain">
-      <img src="../images/FEA/stress-concentration-hero.png" alt="SolidWorks von Mises stress contour showing a stress concentration at a fillet">
-    </figure>
-
-    <section class="cs-story" aria-label="Project summary">
-      <article>
-        <p class="cs-label">The problem</p>
-        <p>A simulation can look convincing and still be wrong. The wrong supports or a coarse mesh quietly skew every result.</p>
-      </article>
-      <article>
-        <p class="cs-label">What I did</p>
+      <article class="cs-sheet__solution">
+        <p class="cs-label">Solution (what I did):</p>
         <p>Matched a beam model to hand calculations, optimized a wing spar, reduced stress at fillets, and compared buckling supports.</p>
       </article>
-      <article>
-        <p class="cs-label">The result</p>
+
+      <article class="cs-answer">
+        <p class="cs-label">Answer:</p>
         <p>Simulation agreed with theory within 0.04%. I recommended the lightest, cheapest spar that met its stiffness target and cut peak stress by up to 35.5%.</p>
       </article>
     </section>
@@ -509,6 +514,6 @@
     </div>
   </footer>
 
-  <script src="../script.js?v=5"></script>
+  <script src="../script.js?v=6"></script>
 </body>
 </html>

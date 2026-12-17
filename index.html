@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Mechanical engineering portfolio of Apolonio Ordaz — Cal Poly SLO student focused on design, analysis, rapid prototyping, and manufacturing.">
-  <meta name="theme-color" content="#000000">
+  <meta name="theme-color" content="#e8ecd7">
   <title>Apolonio Ordaz | Mechanical Engineering</title>
   <meta property="og:type" content="website">
   <meta property="og:title" content="Apolonio Ordaz | Mechanical Engineering">
@@ -12,11 +12,9 @@
   <meta property="og:url" content="https://apolonioordaz.com/">
   <meta property="og:image" content="https://apolonioordaz.com/images/Me%20pics/AO%20Headshot%201.jpg">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23000'/%3E%3Cpath d='M7 24 14 8h4l7 16h-4l-1.5-4h-7L11 24H7zm7-8h4l-2-5-2 5z' fill='%23fff'/%3E%3C/svg%3E">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap">
-  <link rel="stylesheet" href="style.css?v=9">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23e8ecd7'/%3E%3Cpath d='M7 24 14 8h4l7 16h-4l-1.5-4h-7L11 24H7zm7-8h4l-2-5-2 5z' fill='%231f7a4d'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css?v=10">
+  <link rel="stylesheet" href="paper.css?v=1">
 </head>
 <body id="top" class="portfolio-home">
   <a class="skip-link" href="#main-content">Skip to content</a>
@@ -327,6 +325,13 @@
       </div>
       -->
 
+      <div class="filters" role="group" aria-label="Filter projects">
+          <button type="button" aria-pressed="true" data-filter="">All projects</button>
+          <button type="button" aria-pressed="false" data-filter="design">Design &amp; build</button>
+          <button type="button" aria-pressed="false" data-filter="analysis">Analysis</button>
+          <button type="button" aria-pressed="false" data-filter="fluids">Fluids &amp; heat</button>
+        </div>
+
       <div class="feature-list" aria-label="Selected engineering projects">
         <article class="feature reveal" data-category="design">
           <a class="feature__media" href="Projects/vandenberg-internship.html" aria-label="View the Vandenberg P-40 display restoration project"><img src="images/Vandenberg/p40-display.jpg?v=2" alt="P-40 Warhawk display aircraft at Vandenberg Space Force Base" width="2048" height="1153" loading="lazy" decoding="async"><span class="feature__plate">Project 01</span></a>
@@ -409,7 +414,7 @@
         </article>
 
         <article class="feature reveal" data-category="fluids">
-          <a class="feature__media feature__media--contain" href="Projects/air-water-heat-exchanger.html" aria-label="View the air-water heat exchanger case study"><img src="images/Heat Transfer/nusselt-card.svg" alt="Chart of measured Nusselt number rising with Reynolds number above the Dittus-Boelter line" width="800" height="600" loading="lazy" decoding="async"><span class="feature__plate">Project 09</span></a>
+          <a class="feature__media feature__media--contain" href="Projects/air-water-heat-exchanger.html" aria-label="View the air-water heat exchanger case study"><img src="images/Heat Transfer/nusselt-card.svg?v=2" alt="Chart of measured Nusselt number rising with Reynolds number above the Dittus-Boelter line" width="800" height="600" loading="lazy" decoding="async"><span class="feature__plate">Project 09</span></a>
           <div class="feature__copy">
             <div class="feature__meta"><span class="label">Heat transfer · Experiment</span><span class="label">09 / 14</span></div>
             <h3>Air-Water Heat Exchanger Test</h3>
@@ -419,7 +424,7 @@
         </article>
 
         <article class="feature feature--reverse reveal" data-category="fluids">
-          <a class="feature__media feature__media--contain" href="Projects/parallel-vs-counterflow.html" aria-label="View the parallel versus counterflow heat exchanger case study"><img src="images/Heat Transfer/effectiveness-card.svg" alt="Chart of modeled effectiveness rising with hot airflow for parallel flow and counterflow" width="800" height="600" loading="lazy" decoding="async"><span class="feature__plate">Project 10</span></a>
+          <a class="feature__media feature__media--contain" href="Projects/parallel-vs-counterflow.html" aria-label="View the parallel versus counterflow heat exchanger case study"><img src="images/Heat Transfer/effectiveness-card.svg?v=2" alt="Chart of modeled effectiveness rising with hot airflow for parallel flow and counterflow" width="800" height="600" loading="lazy" decoding="async"><span class="feature__plate">Project 10</span></a>
           <div class="feature__copy">
             <div class="feature__meta"><span class="label">Heat transfer · Modeling</span><span class="label">10 / 14</span></div>
             <h3>Parallel vs. Counterflow</h3>
@@ -605,6 +610,6 @@
     </div>
   </footer>
 
-  <script src="script.js?v=5"></script>
+  <script src="script.js?v=6"></script>
 </body>
 </html>
