@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" role="img" aria-labelledby="t d" font-family="Inter, Helvetica Neue, Arial, sans-serif" font-size="28">
+<title id="t">Friction factor versus Reynolds number</title><desc id="d">Five measured friction factors fall from 0.0305 to 0.0215 and stay within 2.1 percent of the Blasius correlation.</desc><rect width="1280" height="720" fill="#111111"/>
+<text x="130" y="48" fill="#ffffff" font-size="32" font-weight="700">Friction landed on the correlation</text>
+<path d="M130 610.0H1230" stroke="#2a2a2a" stroke-width="1.5"/><text x="114" y="619.0" fill="#b3b3b3" text-anchor="end">0.00</text>
+<path d="M130 487.5H1230" stroke="#2a2a2a" stroke-width="1.5"/><text x="114" y="496.5" fill="#b3b3b3" text-anchor="end">0.01</text>
+<path d="M130 365.0H1230" stroke="#2a2a2a" stroke-width="1.5"/><text x="114" y="374.0" fill="#b3b3b3" text-anchor="end">0.02</text>
+<path d="M130 242.5H1230" stroke="#2a2a2a" stroke-width="1.5"/><text x="114" y="251.5" fill="#b3b3b3" text-anchor="end">0.03</text>
+<path d="M130 120.0H1230" stroke="#2a2a2a" stroke-width="1.5"/><text x="114" y="129.0" fill="#b3b3b3" text-anchor="end">0.04</text>
+<text x="180.0" y="650" fill="#b3b3b3" text-anchor="middle">10,000</text>
+<text x="430.0" y="650" fill="#b3b3b3" text-anchor="middle">20,000</text>
+<text x="680.0" y="650" fill="#b3b3b3" text-anchor="middle">30,000</text>
+<text x="930.0" y="650" fill="#b3b3b3" text-anchor="middle">40,000</text>
+<text x="1180.0" y="650" fill="#b3b3b3" text-anchor="middle">50,000</text>
+<text x="680.0" y="694" fill="#b3b3b3" text-anchor="middle">Reynolds number</text><text transform="translate(36 365.0) rotate(-90)" fill="#b3b3b3" text-anchor="middle">Darcy friction factor</text>
+<path d="M207.4 232.8L219.9 237.0L232.4 240.9L244.9 244.6L257.4 248.1L269.9 251.5L282.4 254.7L294.9 257.8L307.4 260.8L319.9 263.6L332.4 266.3L344.9 268.9L357.4 271.5L369.9 273.9L382.4 276.2L394.9 278.5L407.4 280.7L419.9 282.8L432.4 284.9L444.9 286.9L457.4 288.8L469.9 290.7L482.4 292.5L494.9 294.3L507.4 296.0L519.9 297.7L532.4 299.3L544.9 300.9L557.4 302.4L569.9 304.0L582.4 305.4L594.9 306.9L607.4 308.3L619.9 309.7L632.4 311.0L644.9 312.3L657.4 313.6L669.9 314.9L682.4 316.1L694.9 317.3L707.4 318.5L719.9 319.7L732.4 320.8L744.9 321.9L757.4 323.0L769.9 324.1L782.4 325.1L794.9 326.2L807.4 327.2L819.9 328.2L832.4 329.2L844.9 330.1L857.4 331.1L869.9 332.0L882.4 332.9L894.9 333.8L907.4 334.7L919.9 335.6L932.4 336.4L944.9 337.3L957.4 338.1L969.9 338.9L982.4 339.8L994.9 340.5L1007.4 341.3L1019.9 342.1L1032.4 342.9L1044.9 343.6L1057.4 344.4L1069.9 345.1L1082.4 345.8L1094.9 346.5L1107.4 347.2L1119.9 347.9L1132.4 348.6L1144.9 349.3L1157.4 349.9L1159.5 350.1" fill="none" stroke="#22d3ee" stroke-width="4" stroke-linejoin="round"/>
+<path d="M130 88h44" stroke="#22d3ee" stroke-width="4"/>
+<text x="188" y="97" fill="#ffffff">Blasius</text>
+<circle cx="207.4" cy="236.4" r="10" fill="#ffffff" stroke="#111111" stroke-width="3"/>
+<circle cx="453.5" cy="295.2" r="10" fill="#ffffff" stroke="#111111" stroke-width="3"/>
+<circle cx="648.6" cy="317.2" r="10" fill="#ffffff" stroke="#111111" stroke-width="3"/>
+<circle cx="916.4" cy="334.4" r="10" fill="#ffffff" stroke="#111111" stroke-width="3"/>
+<circle cx="1159.5" cy="346.6" r="10" fill="#ffffff" stroke="#111111" stroke-width="3"/>
+<circle cx="363.76" cy="88" r="10" fill="#ffffff" stroke="#111111" stroke-width="3"/>
+<text x="399.76" y="97" fill="#ffffff">Measured</text>
+<text x="207.4" y="212.4" fill="#ffffff" text-anchor="middle">0.0305</text>
+<text x="1159.5" y="322.6" fill="#ffffff" text-anchor="middle">0.0215</text>
+</svg>

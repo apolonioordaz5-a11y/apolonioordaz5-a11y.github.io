@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-labelledby="t d" font-family="Inter, Helvetica Neue, Arial, sans-serif" font-size="25">
+<title id="t">Nusselt number versus Reynolds number</title><desc id="d">Five measured Nusselt numbers rise from 42.1 to 130.3 and sit 11 to 18 percent above the Dittus-Boelter correlation.</desc><rect width="800" height="600" fill="#111111"/>
+<text x="130" y="48" fill="#ffffff" font-size="29" font-weight="700">Measured vs. predicted</text>
+<path d="M130 435.0H750" stroke="#2a2a2a" stroke-width="1.5"/><text x="114" y="444.0" fill="#b3b3b3" text-anchor="end">0</text>
+<path d="M130 339.5H750" stroke="#2a2a2a" stroke-width="1.5"/><text x="114" y="348.5" fill="#b3b3b3" text-anchor="end">50</text>
+<path d="M130 244.1H750" stroke="#2a2a2a" stroke-width="1.5"/><text x="114" y="253.1" fill="#b3b3b3" text-anchor="end">100</text>
+<path d="M130 148.6H750" stroke="#2a2a2a" stroke-width="1.5"/><text x="114" y="157.6" fill="#b3b3b3" text-anchor="end">150</text>
+<text x="158.2" y="475" fill="#b3b3b3" text-anchor="middle">10,000</text>
+<text x="299.1" y="475" fill="#b3b3b3" text-anchor="middle">20,000</text>
+<text x="440.0" y="475" fill="#b3b3b3" text-anchor="middle">30,000</text>
+<text x="580.9" y="475" fill="#b3b3b3" text-anchor="middle">40,000</text>
+<text x="721.8" y="475" fill="#b3b3b3" text-anchor="middle">50,000</text>
+<text x="440.0" y="519" fill="#b3b3b3" text-anchor="middle">Reynolds number</text><text transform="translate(36 277.5) rotate(-90)" fill="#b3b3b3" text-anchor="middle">Nusselt number</text>
+<path d="M173.6 366.9L180.7 364.5L187.7 362.1L194.8 359.7L201.8 357.3L208.9 354.9L215.9 352.6L222.9 350.2L230.0 347.9L237.0 345.6L244.1 343.3L251.1 341.1L258.2 338.8L265.2 336.6L272.3 334.3L279.3 332.1L286.4 329.9L293.4 327.7L300.4 325.5L307.5 323.4L314.5 321.2L321.6 319.0L328.6 316.9L335.7 314.8L342.7 312.6L349.8 310.5L356.8 308.4L363.9 306.3L370.9 304.2L377.9 302.2L385.0 300.1L392.0 298.0L399.1 296.0L406.1 293.9L413.2 291.9L420.2 289.9L427.3 287.8L434.3 285.8L441.4 283.8L448.4 281.8L455.4 279.8L462.5 277.8L469.5 275.8L476.6 273.8L483.6 271.9L490.7 269.9L497.7 267.9L504.8 266.0L511.8 264.0L518.9 262.1L525.9 260.1L532.9 258.2L540.0 256.3L547.0 254.3L554.1 252.4L561.1 250.5L568.2 248.6L575.2 246.7L582.3 244.8L589.3 242.9L596.4 241.0L603.4 239.1L610.4 237.2L617.5 235.4L624.5 233.5L631.6 231.6L638.6 229.8L645.7 227.9L652.7 226.0L659.8 224.2L666.8 222.3L673.9 220.5L680.9 218.7L687.9 216.8L695.0 215.0L702.0 213.2L709.1 211.3L710.3 211.0" fill="none" stroke="#22d3ee" stroke-width="4" stroke-linejoin="round"/>
+<path d="M130 88h44" stroke="#22d3ee" stroke-width="4"/>
+<text x="188" y="97" fill="#ffffff">Dittus-Boelter</text>
+<circle cx="173.6" cy="354.6" r="10" fill="#ffffff" stroke="#111111" stroke-width="3"/>
+<circle cx="312.4" cy="305.2" r="10" fill="#ffffff" stroke="#111111" stroke-width="3"/>
+<circle cx="422.3" cy="272.2" r="10" fill="#ffffff" stroke="#111111" stroke-width="3"/>
+<circle cx="573.2" cy="227.5" r="10" fill="#ffffff" stroke="#111111" stroke-width="3"/>
+<circle cx="710.3" cy="186.2" r="10" fill="#ffffff" stroke="#111111" stroke-width="3"/>
+<circle cx="450.0" cy="88" r="10" fill="#ffffff" stroke="#111111" stroke-width="3"/>
+<text x="486.0" y="97" fill="#ffffff">Measured</text>
+<text x="173.6" y="330.6" fill="#ffffff" text-anchor="middle">42.1</text>
+<text x="710.3" y="162.2" fill="#ffffff" text-anchor="middle">130.3</text>
+</svg>
