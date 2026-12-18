@@ -290,3 +290,15 @@ main.timeline-page { padding-right: var(--gutter); padding-left: var(--gutter); 
   .masthead, .mobile-menu, .filters, .site-foot, .cs-next, .back-link { display: none !important; }
   body { padding-top: 0 !important; }
 }
+
+/* ---------- Screenshots and charts: always show the whole image ---------- */
+.cs-steps--contain { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; }
+.project-detail .cs-page .cs-steps--contain img { aspect-ratio: 8 / 5; height: auto; background: #fff; }
+.project-detail .cs-page .cs-steps img.cs-fit { object-fit: contain; background: #f1f1f1; }
+.cs-sheet .cs-hero--contain img, .cs-sheet .cs-hero--whole img { aspect-ratio: auto; height: auto; }
+.cs-sheet .cs-hero--portrait img { aspect-ratio: 4 / 5; object-fit: cover; }
+.project-detail .flow-chart img:not([src*=".svg"]) { box-sizing: border-box; max-height: 640px; padding: 12px; object-fit: contain; background: #fff; }
+.project-detail .fea-figure--chart img { box-sizing: border-box; padding: 10px; background: #fff; }
+.project-detail .fea-figure img[src*="/FEA/"] { background: #fff; }
+.project-detail .fea-table-wrap { scrollbar-gutter: auto; }
+@media (max-width: 600px) { .cs-steps--contain { grid-template-columns: 1fr; } }
