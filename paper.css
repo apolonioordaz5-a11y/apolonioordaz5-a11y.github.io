@@ -222,6 +222,7 @@ body:not(.portfolio-home) .masthead {
 .cs-sheet .cs-facts dd { font-size: 17px; }
 
 .cs-sheet__solution { grid-column: 1 / -1; max-width: 800px; margin-top: 26px; }
+.cs-sheet p.cs-role { margin-top: 14px; }
 .cs-sheet .cs-answer { grid-column: 1 / -1; justify-self: end; width: min(100%, 680px); margin-top: 16px; padding: 18px 28px 26px; background: var(--ink-box); }
 .cs-sheet .cs-answer p:not(.cs-label) { font-size: 20px; font-weight: 600; line-height: 1.45; }
 
