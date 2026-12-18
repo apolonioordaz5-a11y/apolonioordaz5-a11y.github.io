@@ -215,7 +215,7 @@ body:not(.portfolio-home) .masthead {
 .cs-sheet .cs-hero { margin: 0; padding: 54px 18px 18px; border: 0; overflow: visible; background: var(--ink-box); position: relative; }
 .cs-sheet .cs-hero::before { position: absolute; top: 13px; left: 22px; color: var(--fg); font: 400 27px/1.15 var(--hand); content: "Figure:"; }
 .cs-sheet .cs-hero img { aspect-ratio: 4 / 3; }
-.cs-sheet .cs-hero img[src*=".svg"] { aspect-ratio: auto; object-fit: contain; background: #fff; }
+.cs-sheet .cs-hero img[src*=".svg"] { aspect-ratio: auto; height: auto; object-fit: contain; background: #fff; }
 .cs-hero--contain img, .cs-steps--contain img, .cs-page .cs-figure--diagram img { background: #fff; }
 
 .cs-sheet .cs-facts { display: block; margin: 0; border: 0; background: none; }
