@@ -172,6 +172,8 @@ body:not(.portfolio-home) .masthead {
 .feature[data-category] .feature__meta { padding: 0; border: 0; }
 .feature__meta .label + .label, .feature__plate { display: none; }
 
+.media-focus--duct { object-position: center 100%; }
+
 /* Board layout while every project is showing: P-40 large, FEA wide */
 @media (min-width: 961px) {
   .feature-list:not([data-filter]) .feature:nth-child(1) { grid-row: span 2; grid-column: span 2; }
